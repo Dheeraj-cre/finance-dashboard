@@ -1,16 +1,44 @@
-# React + Vite
+# Finance Dashboard UI
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+##  Overview
 
-Currently, two official plugins are available:
+This project is a clean and responsive finance dashboard built using React.
+It allows users to track financial activity, view transactions, and gain insights.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+##  Tech Stack
 
-## React Compiler
+* React (Vite)
+* JavaScript (ES6+)
+* CSS (Custom styling)
+* Context API (State Management)
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+##  Features
 
-## Expanding the ESLint configuration
+* Dashboard overview (Balance, Income, Expenses)
+* Line Chart (Balance Trend)
+* Donut Chart (Spending Breakdown)
+* Transactions table (filter, search, sort)
+* Role-based UI (Viewer/Admin)
+* Insights section (Top category, savings rate)
+* Responsive design
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+##  Key Decisions
+
+* Used Context API for state management
+* Built custom SVG charts instead of libraries
+* Focused on clean SaaS-style UI
+
+##  Live Demo
+
+[Click Here]([YOUR_VERCEL_LINK](https://finance-dashboard-two-peach.vercel.app/))
+
+
+
+## ▶️ Run Locally
+
+npm install
+npm run dev
+
+## 📌 Note
+
+This project uses mock data and focuses on frontend design and UX.
